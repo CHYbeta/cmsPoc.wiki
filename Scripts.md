@@ -5,7 +5,7 @@
 |icms| v701_sqlinject_getadmin | [icmsv7.0.1 admincp.php sql注入 后台任意登陆](https://chybeta.github.io/2017/09/12/ICMSv7-0-1-admincp-class-php-sql%E6%B3%A8%E5%85%A5%E5%88%86%E6%9E%90/)|
 |discuz| v34_delete_arbitary_files | [discuz ≤ v3.4 任意文件删除](https://chybeta.github.io/2017/10/15/DiscuzX-v3-4-%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E5%88%A0%E9%99%A4%E6%BC%8F%E6%B4%9E/)|
 |beecms| v40_fileupload_getshell | beecms ≤ V4.0_R_20160525 文件上传漏洞|
-|semcms| v23_sqlinject_getadmin | semcms ≤ V2.3 sql注入伪造cookie登陆后台|
+|semcms| v23_sqlinject_getadmin | semcms ≤ V2.3 sql注入 后台任意登陆|
 
 # 分类
 ## phpcms
@@ -16,3 +16,5 @@
 + v701_sqlinject_getadmin
 ## beecms
 + v40_fileupload_getshell
+## semcms
++ v23_sqlinject_getadmin
