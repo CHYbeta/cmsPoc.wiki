@@ -6,7 +6,7 @@
 |discuz| v34_delete_arbitary_files | [discuz ≤ v3.4 任意文件删除](https://chybeta.github.io/2017/10/15/DiscuzX-v3-4-%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E5%88%A0%E9%99%A4%E6%BC%8F%E6%B4%9E/)|
 |beecms| v40_fileupload_getshell | beecms ≤ V4.0_R_20160525 文件上传漏洞|
 |semcms| v23_sqlinject_getadmin | semcms ≤ V2.3 sql注入 后台任意登陆|
-|joomla| v370_sqlinject_getuser | （Joomla v3.7.0 sql注入 com_fields组件）[https://chybeta.github.io/2017/05/19/CVE-2017-8917-Joomla-3-7-0-SQL-Injection%E5%88%86%E6%9E%90/]|
+|joomla| v370_sqlinject_getuser | [Joomla v3.7.0 sql注入 com_fields组件](https://chybeta.github.io/2017/05/19/CVE-2017-8917-Joomla-3-7-0-SQL-Injection%E5%88%86%E6%9E%90/)|
 # 分类
 ## phpcms
 + v960_sqlinject_getpasswd
@@ -18,3 +18,5 @@
 + v40_fileupload_getshell
 ## semcms
 + v23_sqlinject_getadmin
+## joomla
++ v370_sqlinject_getuser
