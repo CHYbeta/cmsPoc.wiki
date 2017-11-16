@@ -22,3 +22,5 @@
 + v23_sqlinject_getadmin
 ## joomla
 + v370_sqlinject_getuser
+## drupal
++ v833_yamlseria_getshell
