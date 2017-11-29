@@ -9,6 +9,7 @@
 |joomla| v370_sqlinject_getuser | [Joomla v3.7.0 sql注入 com_fields组件](https://chybeta.github.io/2017/05/19/CVE-2017-8917-Joomla-3-7-0-SQL-Injection%E5%88%86%E6%9E%90/)|
 |drupal| v833_yamlseria_getshell | Drupal ≤ v8.3.3 yaml反序列化 远程命令执行漏洞|
 |phpoko| v47_fileupload_getshell | phpok ≤ v4.7 文件上传漏洞|
+|seascms| v655_eval_getshell | seacms v6.5.5 eval过滤不当 任意代码执行漏洞|
 
 # 分类
 ## phpcms
@@ -27,3 +28,5 @@
 + v833_yamlseria_getshell
 ## phpok
 + v47_fileupload_getshell
+## seacms
++ v655_eval_getshell
