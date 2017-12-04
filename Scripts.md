@@ -11,8 +11,9 @@
 |phpoko| v47_fileupload_getshell | phpok ≤ v4.7 文件上传漏洞 getshell|
 |seascms| v655_eval_getshell | seacms ≤ v6.5.5 eval过滤不当 任意代码执行漏洞 getshell|
 |seascms| v654_eval_getshell | seacms ≤ v6.5.4 eval过滤不当 任意代码执行漏洞 getshell|
-|seascms| v645_eval_getshell | seacms ≤ v6.4.5 eval过滤不当 任意代码执行漏洞 getshell|
+|seascms| v654_eval_getshell | seacms ≤ v6.5.4 eval过滤不当 任意代码执行漏洞 getshell|
 |niushop| v111_fileupload_getshell | niushop ≤ v1.1.1 文件上传漏洞 getshell|
+|exponent| v238_fileupload_getshell | exponent≤ v2.3.8 文件上传漏洞 getshell|
 
 # 分类
 ## phpcms
@@ -38,3 +39,6 @@
 
 ## niushop
 + v111_fileupload_getshell
+
+## exponent
++ v238_fileupload_getshell
