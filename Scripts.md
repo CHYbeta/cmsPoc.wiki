@@ -43,3 +43,6 @@
 
 ## exponent
 + v238_fileupload_getshell
+
+## tpshop
++ v208_preview_getshell
