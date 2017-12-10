@@ -14,6 +14,7 @@
 |seascms| v654_eval_getshell | seacms ≤ v6.5.4 eval过滤不当 任意代码执行漏洞 getshell|
 |niushop| v111_fileupload_getshell | niushop ≤ v1.1.1 文件上传漏洞 getshell|
 |exponent| v238_fileupload_getshell | exponent≤ v2.3.8 文件上传漏洞 getshell CVE-2016-7095|
+|exponent| v239_install_getshell | exponent≤ v2.3.9 配置文件写入漏洞 getshell CVE-2016-7565|
 |tpshop| v208_preview_getshell | tpshop ≤ v2.0.8 preview页面 getshell|
 |fiyocms| v207_fileupload_getshell | fiyocms≤ v2.0.7 文件上传漏洞 getshell  CVE-2017-7625|
 |duomicms| v132_sqlinject_getpasswd | duomicms≤ v1.3.2 sql注入 获取passwd|
@@ -45,7 +46,7 @@
 
 ## exponent
 + v238_fileupload_getshell
-
++ v239_install_getshell
 ## tpshop
 + v208_preview_getshell
 
