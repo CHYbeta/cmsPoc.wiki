@@ -18,6 +18,7 @@
 |tpshop| v208_preview_getshell | tpshop ≤ v2.0.8 preview页面 getshell|
 |fiyocms| v207_fileupload_getshell | fiyocms≤ v2.0.7 文件上传漏洞 getshell  CVE-2017-7625|
 |duomicms| v132_sqlinject_getpasswd | duomicms≤ v1.3.2 sql注入 获取passwd|
+|zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
 
 # 分类
 ## phpcms
@@ -54,3 +55,5 @@
 + v132_sqlinject_getpasswd
 ## fiyocms
 + v207_fileupload_getshell 
+## zzcms
++ v81_sqlinject_getpasswd
