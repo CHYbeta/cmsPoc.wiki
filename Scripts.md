@@ -22,40 +22,40 @@
 |zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
 
 # 分类
-## phpcms
+## [phpcms](http://www.phpcms.cn/)
 + v960_sqlinject_getpasswd
-## discuz
+## [discuz](http://www.discuz.net/forum.php)
 + v34_delete_arbitary_files
-## icms
+## [icms](http://www.idreamsoft.com/)
 + v701_sqlinject_getadmin
-## beecms
+## [beecms](http://www.beescms.com/)
 + v40_fileupload_getshell
-## semcms
+## [semcms](http://www.sem-cms.com/)
 + v23_sqlinject_getadmin
-## joomla
+## [joomla](https://www.joomla.org/)
 + v370_sqlinject_getuser
-## drupal
+## [drupal](https://www.drupal.org/)
 + v833_yamlseria_getshell
-## phpok
+## [phpok](https://www.phpok.com/)
 + v47_fileupload_getshell
-## seacms
+## [seacms](http://www.seacms.net/)
 + v655_eval_getshell
 + v654_eval_getshell
 + v645_eval_getshell
 
-## niushop
+## [niushop](www.niushop.com.cn/ )
 + v111_fileupload_getshell
 
-## exponent
+## [exponent](http://www.exponentcms.org/)
 + v238_fileupload_getshell
 + v239_install_getshell
-## tpshop
+## [tpshop](http://www.tp-shop.cn/)
 + v208_preview_getshell
 
-## duomicms
+## [duomicms](http://www.duomicms.net/portal.php)
 + v132_sqlinject_getpasswd
-## fiyocms
+## [fiyocms](https://sourceforge.net/projects/fiyo-cms/)
 + v207_fileupload_getshell
 + v207_fileread_getconfig
-## zzcms
+## [zzcms](http://www.zzcms.net/)
 + v81_sqlinject_getpasswd
