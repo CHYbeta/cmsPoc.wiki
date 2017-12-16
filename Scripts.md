@@ -17,6 +17,7 @@
 |exponent| v239_install_getshell | exponent≤ v2.3.9 配置文件写入漏洞 getshell CVE-2016-7565|
 |tpshop| v208_preview_getshell | tpshop ≤ v2.0.8 preview页面 getshell|
 |fiyocms| v207_fileupload_getshell | fiyocms≤ v2.0.7 文件上传漏洞 getshell  CVE-2017-7625|
+|fiyocms| v207_fileread_getconfig | fiyocms≤ v2.0.7 任意文件读取漏洞 获取config.php信息 CVE-2017-17104|
 |duomicms| v132_sqlinject_getpasswd | duomicms≤ v1.3.2 sql注入 获取passwd|
 |zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
 
@@ -54,6 +55,7 @@
 ## duomicms
 + v132_sqlinject_getpasswd
 ## fiyocms
-+ v207_fileupload_getshell 
++ v207_fileupload_getshell
++ v207_fileread_getconfig
 ## zzcms
 + v81_sqlinject_getpasswd
