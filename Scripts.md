@@ -14,10 +14,10 @@
 |seascms| v654_eval_getshell | seacms ≤ v6.5.4 eval过滤不当 任意代码执行漏洞 getshell|
 |niushop| v111_fileupload_getshell | niushop ≤ v1.1.1 文件上传漏洞 getshell|
 |exponent| v238_fileupload_getshell | exponent≤ v2.3.8 文件上传漏洞 getshell CVE-2016-7095|
-|exponent| v239_install_getshell | exponent≤ v2.3.9 配置文件写入漏洞 getshell CVE-2016-7565|
+|exponent| v239_install_getshell | [exponent≤ v2.3.9 配置文件写入漏洞 getshell CVE-2016-7565](https://chybeta.github.io/2017/12/11/CVE-2016-7565-Exponent-CMS-2-3-9-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%86%99%E5%85%A5-getshell%E5%88%86%E6%9E%90/)|
 |tpshop| v208_preview_getshell | tpshop ≤ v2.0.8 preview页面 getshell|
 |fiyocms| v207_fileupload_getshell | fiyocms≤ v2.0.7 文件上传漏洞 getshell  CVE-2017-7625|
-|fiyocms| v207_fileread_getconfig | fiyocms≤ v2.0.7 任意文件读取漏洞 获取config.php信息 CVE-2017-17104|
+|fiyocms| v207_fileread_getconfig | [fiyocms≤ v2.0.7 任意文件读取漏洞 获取config.php信息 CVE-2017-17104](https://github.com/FiyoCMS/FiyoCMS/issues/11)|
 |duomicms| v132_sqlinject_getpasswd | duomicms≤ v1.3.2 sql注入 获取passwd|
 |zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
 
