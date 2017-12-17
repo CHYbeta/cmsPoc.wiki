@@ -20,7 +20,7 @@
 |fiyocms| v207_fileread_getconfig | [fiyocms≤ v2.0.7 任意文件读取漏洞 获取config.php信息 CVE-2017-17104](https://github.com/FiyoCMS/FiyoCMS/issues/11)|
 |duomicms| v132_sqlinject_getpasswd | duomicms≤ v1.3.2 sql注入 获取passwd|
 |zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
-
+|appcms| v20101_backdoor_getshell | appcms = v2.0.101 content_list.php后门 getshell|
 # 分类
 ## [phpcms](http://www.phpcms.cn/)
 + v960_sqlinject_getpasswd
@@ -59,3 +59,5 @@
 + v207_fileread_getconfig
 ## [zzcms](http://www.zzcms.net/)
 + v81_sqlinject_getpasswd
+## [appcms](http://www.appcms.cc/)
++ v20101_backdoor_getshell
