@@ -19,6 +19,7 @@
 |fiyocms| v207_fileupload_getshell | fiyocms≤ v2.0.7 文件上传漏洞 getshell  CVE-2017-7625|
 |fiyocms| v207_fileread_getconfig | [fiyocms≤ v2.0.7 任意文件读取漏洞 获取config.php信息 CVE-2017-17104](https://github.com/FiyoCMS/FiyoCMS/issues/11)|
 |duomicms| v132_sqlinject_getpasswd | duomicms ≤ v1.3.2 sql注入 获取passwd|
+|duomicms| v132_eval_getshell | duomicms ≤ v1.3.2 search.php eval过滤不当 任意代码执行漏洞 getshell|
 |zzcms| v81_sqlinject_getpasswd | zzcms≤ v8.1 sql注入 获取passwd|
 |appcms| v20101_backdoor_getshell | [appcms = v2.0.101 content_list.php后门 getshell](https://chybeta.github.io/2017/12/17/AppCMS-2-0-101-%E5%90%8E%E9%97%A8%E5%88%86%E6%9E%90/)|
 |axublog| v106_sqlinject_getpasswd | [axublog ≤ v1.0.6 hit.php sql注入 获得账号密码](https://chybeta.github.io/2017/12/26/axublog-v1-0-6-%E4%B8%A4%E5%A4%84sql%E6%B3%A8%E5%85%A5%E5%88%86%E6%9E%90/#sql%E6%B3%A8%E5%85%A5%E4%B8%80%EF%BC%9Ahit-php)|
@@ -57,6 +58,7 @@
 
 ## [duomicms](http://www.duomicms.net/portal.php)
 + v132_sqlinject_getpasswd
++ v132_eval_getshell
 ## [fiyocms](https://sourceforge.net/projects/fiyo-cms/)
 + v207_fileupload_getshell
 + v207_fileread_getconfig
