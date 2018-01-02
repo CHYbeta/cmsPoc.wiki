@@ -24,6 +24,7 @@
 |appcms| v20101_backdoor_getshell | [appcms = v2.0.101 content_list.php后门 getshell](https://chybeta.github.io/2017/12/17/AppCMS-2-0-101-%E5%90%8E%E9%97%A8%E5%88%86%E6%9E%90/)|
 |axublog| v106_sqlinject_getpasswd | [axublog ≤ v1.0.6 hit.php sql注入 获得账号密码](https://chybeta.github.io/2017/12/26/axublog-v1-0-6-%E4%B8%A4%E5%A4%84sql%E6%B3%A8%E5%85%A5%E5%88%86%E6%9E%90/#sql%E6%B3%A8%E5%85%A5%E4%B8%80%EF%BC%9Ahit-php)|
 |axublog| v106_sqlinject_getadmin | [axublog ≤ v1.0.6 ad/login.php sql注入 后台管理员登陆](https://chybeta.github.io/2017/12/26/axublog-v1-0-6-%E4%B8%A4%E5%A4%84sql%E6%B3%A8%E5%85%A5%E5%88%86%E6%9E%90/#sql%E6%B3%A8%E5%85%A5%E4%BA%8C%EF%BC%9Aad-login-php)|
+|easycms| v11_sqlinject_getpasswd | easycms ≤ v1.1 PersonAction.class.php sql注入漏洞 获取passwd|
 
 # 分类
 ## [phpcms](http://www.phpcms.cn/)
@@ -70,3 +71,6 @@
 ## [axublog](http://www.axublog.com/)
 + v106_sqlinject_getpasswd
 + v106_sqlinject_getadmin
+
+## [easycms](http://www.easycms.cc/)
++ v11_sqlinject_getpasswd
