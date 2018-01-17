@@ -26,6 +26,8 @@
 |axublog| v106_sqlinject_getadmin | [axublog ≤ v1.0.6 ad/login.php sql注入 后台管理员登陆](https://chybeta.github.io/2017/12/26/axublog-v1-0-6-%E4%B8%A4%E5%A4%84sql%E6%B3%A8%E5%85%A5%E5%88%86%E6%9E%90/#sql%E6%B3%A8%E5%85%A5%E4%BA%8C%EF%BC%9Aad-login-php)|
 |easycms| v11_sqlinject_getpasswd | easycms ≤ v1.1 PersonAction.class.php sql注入漏洞 获取passwd|
 |opensns| v280_fileupload_getshell | opensns ≤ v2.8.0 uploadPictureBase64.html 文件上传漏洞 getshell|
+|iwebshop| v46_sqlinject_getpasswd | iwebshop ≤ 4.6 sql注入 获得管理员账号密码|
+
 # 分类
 ## [phpcms](http://www.phpcms.cn/)
 + v960_sqlinject_getpasswd
@@ -77,3 +79,6 @@
 
 ## [opensns](http://www.opensns.cn/)
 + v280_fileupload_getshell
+
+## [iwebshop](http://www.aircheng.com/)
++ v46_sqlinject_getpasswd
